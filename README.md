@@ -17,6 +17,18 @@ Alternatively, you can download the latest binary from releases or actions and f
 esptool.py --port /dev/ttyACM0 write_flash 0x00000 Bruce-<device>.bin
 ```
 
+### Build from source (PlatformIO)
+
+For 3.5" ST7796 ESP32 modules:
+
+- Resistive touch models (usually include a touch pen): `pio run -e ESP32-35-ST7796R`
+- Capacitive touch models (GT911): `pio run -e CYD-3248S035C`
+
+Upload the resistive build:
+```sh
+pio run -e ESP32-35-ST7796R -t upload --upload-port COMx
+```
+
 **For m5stack devices**
 
 If you already use M5Launcher to manage your m5stack device, you can install it with OTA
